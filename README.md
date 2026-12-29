@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Shatmika! 
+ B.Tech Cybersecurity Student
+Interested in Cybersecurity, Software Development and Problem Solving.
 
-<!--
-**shatmikasomanathan/shatmikasomanathan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Technical Skills
+- Programming: Java, Python, C, C++
+- Cybersecurity: Kali Linux, Linux, Networking, OSINT, Shell Scripting
+- Tools: Git, GitHub, VS Code
 
-Here are some ideas to get you started:
+## Collaborative Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Projects I've been involved in:
+
+| Project | Repository |
+| CITIZEN | [View Project](https://github.com/praveen-i10/CITIZEN) |
+| Vajra – The Defender | [View Project](https://github.com/RajaSankaraNarayan/Vajra---The-Defender) |
+| Hotel Reservation System | [View Project](https://github.com/HRao3082/HotelReservationSystem) |
+
+## Connect With Me
+- GitHub: [My Profile](https://github.com/shatmikasomanathan)
