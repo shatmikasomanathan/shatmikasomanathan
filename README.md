@@ -14,6 +14,7 @@ Projects I've been involved in:
 | Project | Repository |
 | CITIZEN | [View Project](https://github.com/praveen-i10/CITIZEN) |
 | Vajra – The Defender | [View Project](https://github.com/RajaSankaraNarayan/Vajra---The-Defender) |
+| ShieldX | https://github.com/RajaSankaraNarayan/SheildX |
 | Hotel Reservation System | [View Project](https://github.com/HRao3082/HotelReservationSystem) |
 
 ## Connect With Me
